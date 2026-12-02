@@ -5,6 +5,8 @@ Group 19: Aryan Chawla and Hassan Hamze
 
 This app predicts whether a patient is likely to have heart disease using 13 clinical features from the UCI Heart Disease (Cleveland) dataset.
 
+Live app: https://heart-disease-app-bda700ha.streamlit.app
+
 ## Dataset
 
 UCI Heart Disease, Cleveland cohort (303 patients).  
